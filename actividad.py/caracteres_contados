@@ -1,0 +1,9 @@
+from collections import Counter
+
+def contar_caracteres(texto):
+    return Counter(texto.lower())  # convierte a minúsculas para contar sin distinguir mayúsculas
+texto = input("Ingresa un texto para contar sus caracteres: ")
+conteo = contar_caracteres(texto)
+print("Conteo de caracteres:")
+for caracter, cantidad in conteo.items():
+    print(f"'{caracter}': {cantidad}")
